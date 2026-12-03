@@ -25,9 +25,8 @@ contract StakingAppTest is Test {
 
     function setUp() external {
         stakingToken = new StakingToken(name_, symbol_);
-        stakingApp = new StakingApp(
-            address(stakingToken), owner_, stakingPeriod_, fixedStakingAmount_, rewardPerPeriod_
-        );
+        stakingApp =
+            new StakingApp(address(stakingToken), owner_, stakingPeriod_, fixedStakingAmount_, rewardPerPeriod_);
     }
 
     function testStakingTokenCorrectCorrectlyDeployed() external view {
